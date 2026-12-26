@@ -4,11 +4,11 @@ Cybersecurity: The Complete Zero-to-Mastery Encyclopedia
 
 Volume 1 — Community Review Edition v0.1
 
-""Community Review" (https://img.shields.io/badge/Status-Community_Review-orange)" (book/cyberSecurity-vol-1-Community-Review-v0.1.pdf)
+[![Community Review](https://img.shields.io/badge/Status-Community_Review-orange)](book/cyberSecurity-vol-1-Community-Review-v0.1.pdf)
 
-""GitHub Discussions" (https://img.shields.io/badge/Feedback-GitHub_Discussions-blue)" (../../discussions)
+[![GitHub Discussions](https://img.shields.io/badge/Feedback-GitHub_Discussions-blue)](https://github.com/Ankryptx/Project-cybersecurity-encyclopedia/discussions)
 
-""Contributions Welcome" (https://img.shields.io/badge/Contributions-Welcome-brightgreen)" (../../issues)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](https://github.com/Ankryptx/Project-cybersecurity-encyclopedia/issues)
 
 Welcome to Project Polymath, an independent educational initiative focused on building deep knowledge, practical skills, critical thinking and interdisciplinary understanding.
 
@@ -210,6 +210,7 @@ The objective is to combine community knowledge with responsible editorial judgm
 
 The repository is organized to separate the published book, chapter materials, community guidelines and supporting resources.
 
+```text
 Project-cybersecurity-encyclopedia/
 │
 ├── .github/
@@ -217,13 +218,13 @@ Project-cybersecurity-encyclopedia/
 │   │   ├── report-a-mistake.md
 │   │   ├── suggest-a-topic.md
 │   │   └── suggest-an-edit.md
-│   │
 │   └── PULL_REQUEST_TEMPLATE.md
 │
 ├── book/
 │   └── cyberSecurity-vol-1-Community-Review-v0.1.pdf
 │
 ├── chapters/
+│   └── Individual chapter materials (when published)
 │
 ├── community/
 │   ├── EDITORIAL_POLICY.md
@@ -238,6 +239,69 @@ Project-cybersecurity-encyclopedia/
 ├── CONTRIBUTING.md
 ├── LICENSE
 └── README.md
+
+The outer triple-backtick lines are important. They make GitHub display the tree in a properly formatted code block.
+
+## 3. Save your changes
+
+1. Scroll down to the bottom of the GitHub editor.
+2. Click **Commit changes**.
+3. Use a message such as `Fix README Markdown formatting`.
+4. Commit directly to `main`.
+
+## 4. Check the result
+
+<box border radius="lg" padding={3} gap={2}>
+  **What you should see after fixing it**
+
+  <row align="center" wrap="wrap" gap={2}>
+    <badge color="warning">Community Review</badge>
+    <badge color="info">GitHub Discussions</badge>
+    <badge color="success">Contributions Welcome</badge>
+  </row>
+  <divider color="subtle"/>
+  **Repository Structure**
+
+  ```text
+  Project-cybersecurity-encyclopedia/
+  ├── .github/
+  ├── book/
+  ├── chapters/
+  ├── community/
+  ├── resources/
+  ├── README.md
+  └── LICENSE```text
+Project-cybersecurity-encyclopedia/
+│
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── report-a-mistake.md
+│   │   ├── suggest-a-topic.md
+│   │   └── suggest-an-edit.md
+│   └── PULL_REQUEST_TEMPLATE.md
+│
+├── book/
+│   └── cyberSecurity-vol-1-Community-Review-v0.1.pdf
+│
+├── chapters/
+│   └── Individual chapter materials (when published)
+│
+├── community/
+│   ├── EDITORIAL_POLICY.md
+│   └── REVIEW_GUIDELINES.md
+│
+├── resources/
+│   └── REFERENCES.md
+│
+├── .gitignore
+├── CHANGELOG.md
+├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
+├── LICENSE
+└── README.md
+```
+
+The outer triple-backtick lines are important. They make GitHub display the tree in a properly formatted code block.
 
 The structure may evolve as the project grows.
 
