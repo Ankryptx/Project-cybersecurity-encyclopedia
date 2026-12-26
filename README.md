@@ -10,7 +10,7 @@ The blueprint provides an overview of the learning architecture, curriculum stru
 
 📄 Blueprint Overview
 
-"View / Download Academy 01 — Blueprint Overview (PDF)" (resources/ACADEMY_01_BLUEPRINT_OVERVIEW.pdf)
+[📥 View / Download Academy 01 — Blueprint Overview (PDF)](resources/ACADEMY_01_BLUEPRINT_OVERVIEW.pdf)
 
 This document is intended to help learners and reviewers understand the academic structure behind the encyclopedia.
 
@@ -22,7 +22,8 @@ What can you review?
 - The relationship between foundational and advanced topics.
 - The intended direction of the Cybersecurity Academy.
 
-Community feedback is welcome: If you notice missing subjects, unclear learning sequences, unnecessary complexity, or opportunities to improve the curriculum, please share your suggestions through "GitHub Discussions" (../../discussions) or "Issues" (../../issues).
+Community feedback is welcome: If you notice missing subjects, unclear learning sequences, unnecessary complexity, or opportunities to improve the curriculum, please share your suggestions through [GitHub Discussions](../../discussions)
+[GitHub Issues](../../issues)
 
 Note: The blueprint describes the planned curriculum architecture. The published textbook may evolve through research, technical verification, and community review.
 
