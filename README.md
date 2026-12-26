@@ -2,6 +2,30 @@ PROJECT POLYMATH
 
 Cybersecurity: The Complete Zero-to-Mastery Encyclopedia
 
+🧭 Academy 01 — Cybersecurity Blueprint
+
+Before exploring the textbook, you can review the complete curriculum blueprint behind this Cybersecurity Academy.
+
+The blueprint provides an overview of the learning architecture, curriculum structure, modules, learning progression, and overall direction of Project Polymath's Cybersecurity Academy.
+
+📄 Blueprint Overview
+
+"View / Download Academy 01 — Blueprint Overview (PDF)" (resources/ACADEMY_01_BLUEPRINT_OVERVIEW.pdf)
+
+This document is intended to help learners and reviewers understand the academic structure behind the encyclopedia.
+
+What can you review?
+
+- Overall cybersecurity curriculum architecture.
+- Learning roadmap and progression.
+- Module organization and prerequisites.
+- The relationship between foundational and advanced topics.
+- The intended direction of the Cybersecurity Academy.
+
+Community feedback is welcome: If you notice missing subjects, unclear learning sequences, unnecessary complexity, or opportunities to improve the curriculum, please share your suggestions through "GitHub Discussions" (../../discussions) or "Issues" (../../issues).
+
+Note: The blueprint describes the planned curriculum architecture. The published textbook may evolve through research, technical verification, and community review.
+
 Volume 1 — Community Review Edition v0.1
 
 [![Community Review](https://img.shields.io/badge/Status-Community_Review-orange)](book/cyberSecurity-vol-1-Community-Review-v0.1.pdf)
