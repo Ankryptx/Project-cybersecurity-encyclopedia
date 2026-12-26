@@ -4,8 +4,10 @@ Cybersecurity: The Complete Zero-to-Mastery Encyclopedia
 
 Volume 1 — Community Review Edition v0.1
 
-""Community Review" (https://img.shields.io/badge/Status-Community%20Review-orange)" (book/cyberSecurity-vol-1-Community-Review-v0.1.pdf)
-""GitHub Discussions" (https://img.shields.io/badge/Feedback-GitHub%20Discussions-blue)" (../../discussions)
+""Community Review" (https://img.shields.io/badge/Status-Community_Review-orange)" (book/cyberSecurity-vol-1-Community-Review-v0.1.pdf)
+
+""GitHub Discussions" (https://img.shields.io/badge/Feedback-GitHub_Discussions-blue)" (../../discussions)
+
 ""Contributions Welcome" (https://img.shields.io/badge/Contributions-Welcome-brightgreen)" (../../issues)
 
 Welcome to Project Polymath, an independent educational initiative focused on building deep knowledge, practical skills, critical thinking and interdisciplinary understanding.
@@ -222,7 +224,6 @@ Project-cybersecurity-encyclopedia/
 │   └── cyberSecurity-vol-1-Community-Review-v0.1.pdf
 │
 ├── chapters/
-│   └── Individual chapter materials (when published)
 │
 ├── community/
 │   ├── EDITORIAL_POLICY.md
