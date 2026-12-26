@@ -35,7 +35,7 @@ Cybersecurity — Volume 1
 
 </details>Download
 
-"📥 Download Cybersecurity Volume 1 — PDF" (book/cyberSecurity-vol-1-Community-Review-v0.1.pdf)
+"📥 Download Cybersecurity Volume 1 — PDF" (book/cyber-vol1-foundations.pdf)
 
 You can view the PDF in your browser or download it and open it using a PDF reader.
 
